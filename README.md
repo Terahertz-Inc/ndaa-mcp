@@ -15,7 +15,7 @@
 | Transport | Streamable HTTP |
 | Auth | None. Public, read-only |
 | npm (stdio) | [`ndaa-mcp`](https://www.npmjs.com/package/ndaa-mcp) |
-| Registry name | `io.github.tera-sarah/ndaa-ai` (see [`server.json`](server.json)) |
+| Registry name | `ai.ndaa/mcp` ([Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=ai.ndaa%2Fmcp), remote endpoint above) |
 
 ## Tools
 
