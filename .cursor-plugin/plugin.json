@@ -2,7 +2,7 @@
   "name": "ndaa-ai",
   "displayName": "NDAA.AI FY2027 Tracker",
   "description": "Public FY2027 NDAA tracker: bill status, section text, House vs Senate diffs, and news from ndaa.ai.",
-  "version": "0.1.1",
+  "version": "1.1.0",
   "author": {
     "name": "Terahertz, Inc.",
     "email": "support@ndaa.ai"
